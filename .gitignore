@@ -1,0 +1,9 @@
+# Fichiers générés par Maven
+target/
+
+# Paramètres personnels Eclipse
+.metadata/
+.settings/
+
+# Fichiers système macOS
+.DS_Store
